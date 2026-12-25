@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEON COAST — Browser Edition</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="loading"><div class="loader"></div><p>BUILDING NEON COAST…</p></div>
+  <div id="game"></div>
+  <header class="brand"><span class="logo">NC</span><div><b>NEON COAST</b><small>BROWSER EDITION</small></div></header>
+  <section class="hud">
+    <div class="stats">
+      <div><small>BALANCE</small><strong id="cash">$0</strong></div>
+      <div><small>DELIVERIES</small><strong id="jobs">0</strong></div>
+      <div><small>VEHICLE</small><strong id="vehicle">ON FOOT</strong></div>
+    </div>
+    <div class="mission"><small>ACTIVE DELIVERY</small><strong id="mission">Find your vehicle and drive to the gold marker.</strong><span id="distance">—</span></div>
+  </section>
+  <div class="minimap-wrap"><canvas id="minimap" width="180" height="180"></canvas><span>COAST DISTRICT</span></div>
+  <div class="toast" id="toast">Welcome to Neon Coast!</div>
+  <div class="help">
+    <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE / DRIVE</span>
+    <span><kbd>SHIFT</kbd> SPRINT</span>
+    <span><kbd>F</kbd> ENTER / EXIT CAR</span>
+    <span><kbd>SPACE</kbd> BRAKE</span>
+    <span><kbd>R</kbd> RESET CAR</span>
+    <span><kbd>H</kbd> HELP</span>
+  </div>
+  <div class="mobile-controls">
+    <div class="dpad">
+      <button data-key="w">▲</button>
+      <div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div>
+    </div>
+    <div class="mobile-actions"><button data-action="enter">F<br><small>CAR</small></button><button data-key=" ">■<br><small>BRAKE</small></button></div>
+  </div>
+  <div class="help-panel" id="helpPanel">
+    <button id="closeHelp">×</button><h2>NEON COAST</h2>
+    <p>Explore the city, find your orange car, and complete delivery missions to earn cash.</p>
+    <p><b>On foot:</b> WASD to walk. Get close to your car and press F.</p>
+    <p><b>Driving:</b> W/S accelerate and reverse, A/D steer, Space brake. Press F when stopped to exit.</p>
+    <p>Follow the gold beacon to the next delivery destination. Avoid buildings and traffic.</p>
+  </div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
